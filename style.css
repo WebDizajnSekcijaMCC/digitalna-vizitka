@@ -1,0 +1,95 @@
+/* Osnovni stilovi i pozadina */
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Glavna kartica */
+.card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 320px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Ikona na vrhu */
+.header-icon {
+    font-size: 50px;
+    color: #764ba2;
+    margin-bottom: 15px;
+}
+
+/* Stil za profilnu sliku na vrhu */
+.avatar-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%; /* Da bude okrugla */
+    border: 5px solid white; /* Mali bijeli okvir */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    margin-bottom: 20px;
+    object-fit: cover; /* Da se slika ne izduži */
+}
+
+h1 {
+    margin: 10px 0;
+    color: #333;
+    font-size: 24px;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* Stilovi za linkove/dugmad */
+.links-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.link-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #764ba2;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.link-item:hover {
+    background: #667eea;
+    box-shadow: 0 5px 15px rgba(118, 75, 162, 0.4);
+}
+
+.link-item i {
+    font-size: 18px;
+}
+
+/* Footer dio */
+.footer {
+    margin-top: 30px;
+    font-size: 12px;
+    color: #888;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+}
